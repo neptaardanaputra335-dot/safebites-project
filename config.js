@@ -1,0 +1,1 @@
+const API_BASE_URL = "https://safebites-backend-9idm4646p-putra-s-projects7.vercel.app";
